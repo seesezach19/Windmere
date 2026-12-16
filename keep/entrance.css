@@ -1,0 +1,21 @@
+#curtain{
+  position:fixed;inset:0;z-index:5;display:grid;place-items:center;
+  background:#081426;transition:opacity .28s ease;
+}
+#curtain.departing{opacity:0;pointer-events:none}
+#curtain .track{
+  width:min(64vw,340px);height:5px;border-radius:5px;overflow:hidden;
+  background:#283850;box-shadow:0 0 0 1px #02091580;
+}
+#curtain .track i{
+  display:block;height:100%;border-radius:inherit;width:var(--value,8%);
+  background:linear-gradient(90deg,#d8a459,#ffe5a7);transition:width .16s ease-out;
+}
+#curtain .track:not([aria-valuenow]) i{animation:fetching 1.15s ease-in-out infinite alternate}
+@keyframes fetching{to{transform:translateX(1150%)}}
+#curtain .failure{max-width:26em;padding:24px;text-align:center;line-height:1.5}
+#retry{width:auto;padding:0 22px;border-radius:24px;font:inherit}
+@media(prefers-reduced-motion:reduce){
+  #curtain,#curtain .track i{transition:none}
+  #curtain .track:not([aria-valuenow]) i{animation:none}
+}

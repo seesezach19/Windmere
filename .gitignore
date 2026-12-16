@@ -1,0 +1,66 @@
+node_modules/
+dist/
+.qa/
+*.log
+
+# Local workspaces, private references and generated media
+/.codex-attachments/
+/.codex/
+/.openai/
+/sites/
+/tmp/
+/output/
+/TASKS.md
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+__pycache__/
+*.blend*
+*.glb
+*.wav
+*.mp4
+/keep/arrival.webp
+
+# Only the performances and scores used by the live piano
+/soundtrack/*
+!/soundtrack/Windmere.mp3
+!/soundtrack/Flightpath.mp3
+!/soundtrack/Star-Lake.mp3
+!/soundtrack/A Waltz for Old Rowan.mid
+!/soundtrack/80 - The Lake Keeps the Stars.mid
+!/soundtrack/128 - Swallow Post.mid
+
+# Historical renders, study galleries and local art boards
+/model/*.html
+/model/*.png
+/model/*.jpg
+/model/*.md
+/model/Face-Concepts/
+/model/References/
+/model/collected/*.jpg
+/model/collected/Repairs.html
+/model/collected/README.md
+/model/orrery/*.jpg
+/model/orrery/*.md
+/model/layout-study/README.md
+
+# Keep the route, runtime assets and source materials for the packers
+/model/Landscape/*.png
+!/model/Landscape/Blooms.png
+/model/Landscape/Lake-Concepts/
+/model/Landscape/Review/
+/model/Landscape/Map/*
+!/model/Landscape/Map/route.json
+/model/Landscape/Research/*
+!/model/Landscape/Research/count-plants.mjs
+!/model/Landscape/Research/PolyHaven/
+/model/Landscape/Research/PolyHaven/*/*_2k.jpg
+/model/Landscape/Research/PolyHaven/Tree-study.md
+/model/Landscape/Research/PolyHaven/island_tree_01/*
+!/model/Landscape/Research/PolyHaven/island_tree_01/textures/
+/model/Landscape/Research/PolyHaven/island_tree_01/textures/*
+!/model/Landscape/Research/PolyHaven/island_tree_01/textures/*_leaves_diff_1k.jpg
+!/model/Landscape/Research/PolyHaven/island_tree_01/textures/*_leaves_nor_gl_1k.jpg
+!/model/Landscape/Research/PolyHaven/island_tree_01/textures/*_leaves_alpha_1k.png

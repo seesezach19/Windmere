@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>The Admiral’s Garden · Architectural studies</title>
+<style>
+:root{--ink:#213148;--copper:#8c5525;--paper:#fbf3df;--line:#bca57a94;color:var(--ink);background:var(--paper);font:16px Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 50% 29%,#fffdf4 0%,#fbf4e3 60%,#efe2c8 100%)}
+button,select{color:inherit;font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:5px;background:#fffaf0c7;padding:9px 14px;min-height:40px}
+button:hover,select:hover{background:#fffdf7;border-color:var(--copper)}
+button:focus-visible,select:focus-visible{outline:3px solid #ac7135;outline-offset:2px}
+button[aria-pressed="true"],.fill{color:#fff1cd;background:var(--ink);border-color:var(--ink)}
+button:disabled{opacity:.42;cursor:default}
+[hidden]{display:none!important}
+#album{max-width:1850px;margin:auto;padding:clamp(17px,2.7vh,42px) 3vw 25px}
+.head{text-align:center}
+.small{text-transform:uppercase;letter-spacing:.16em;font:600 11px/1.5 Arial,sans-serif;letter-spacing:.16em;color:var(--copper)}
+.engraving{display:flex;align-items:center;justify-content:center;gap:12px}
+.engraving:before,.engraving:after{content:"";width:65px;border-top:1px solid var(--line)}
+h1{font-size:clamp(32px,3.45vw,58px);font-weight:400;letter-spacing:-.04em;margin:5px 0 0}h2{font-weight:400;letter-spacing:-.035em;margin:0}
+#sheets{margin-top:13px;display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+#sheets button{font-size:15px;padding:6px 13px;min-height:34px}
+#plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:15px;border-block:1px solid var(--line)}
+#plates.decks .art img{height:clamp(160px,min(30dvh,18vw),360px)}
+#plates.decks .plate{padding-inline:.55vw}
+#plates.decks p{max-width:34ch}
+#plates.decks .art{margin-block:12px}
+@media(max-width:740px){#sheets button{min-height:40px;padding:7px 10px}#plates.decks .art img{height:auto;max-height:42dvh}#plates.decks .art{margin-block:5px}.word{display:none}}
+@media(min-width:741px) and (max-height:860px){#album .art img{max-height:46dvh}}
+.plate{text-align:center;display:flex;flex-direction:column;padding:13px 1.2vw 20px;align-items:center;position:relative}
+.plate+.plate{border-left:1px solid var(--line)}
+.plate h2{font-size:clamp(24px,2.3vw,41px);margin-top:6px}
+.plate h2 i{font-size:.83em;color:var(--copper);margin-right:.29em}
+.plate p{margin:9px 0 14px;max-width:37ch;color:#4c443d;line-height:1.42;font-size:clamp(15px,1.07vw,18px);text-wrap:pretty}
+.art{display:block;padding:0;border:0;width:100%;background:none;cursor:zoom-in;min-height:0}
+.art:hover{background:none}
+.art img{width:100%;height:clamp(300px,min(50dvh,32vw),720px);object-fit:contain;transition:transform .28s ease}
+.art:hover img{transform:translateY(-3px)}
+.buttons,.row{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;align-items:center}.buttons{margin-top:auto}
+.foot{margin:16px auto 0;color:#644c37;font-style:italic;text-align:center;font-size:15px;line-height:1.45}
+#studio{height:100dvh;display:flex;flex-direction:column}
+nav,#dock{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:#fcf4e5ed;padding:12px 2%;border-bottom:1px solid var(--line)}
+#dock{border-top:1px solid var(--line);border-bottom:0;justify-content:center;gap:13px}
+#stage{position:relative;flex:1;overflow:hidden;touch-action:none}
+#stage canvas{width:100%;height:100%;display:block;cursor:grab}
+#stage canvas:active{cursor:grabbing}
+#stage.walk{background:linear-gradient(#93c9dc,#fbedd3 66%,#a8bca8 67%,#6a8984)}
+#readout{position:absolute;left:50%;top:12px;max-width:95%;transform:translateX(-50%);background:#fffae8ee;color:#302617;padding:7px 13px;border-radius:3px;pointer-events:none;text-align:center}
+#notice{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-size:21px;background:#faf3e4;padding:20px}
+#help{font-size:14px;color:#654c35;text-align:center}
+#room{max-width:47vw}#layout{font-size:18px}#keys{position:absolute;left:18px;bottom:18px;display:grid;grid-template-columns:repeat(3,48px);gap:3px}
+#keys button{width:48px;height:48px;touch-action:none;user-select:none;background:#fff9ebdc;font-size:21px}
+#keys button:first-child{grid-column:2}
+#keys button:nth-child(2){grid-column:1}
+#keys button:active{color:white;background:var(--ink)}
+#tags{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);min-height:0;border-radius:4px;font-size:14px;padding:5px 8px;white-space:nowrap;background:#fff8e9f5;box-shadow:0 2px 6px #24150026}
+#caption{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);text-align:center;font-style:italic;pointer-events:none;width:min(640px,92%);text-shadow:0 0 8px #fff,0 0 5px #fff}
+@media(max-width:870px){nav{justify-content:center}nav,#dock{padding:7px 6px;gap:6px}.row{gap:5px}button,select{font-size:15px;padding:7px 9px;min-height:40px}
+#dock{gap:5px}#help{width:100%;font-size:13px}#layout{font-size:16px}.pin{font-size:12px;padding:4px 6px}}
+@media(max-width:740px){#plates{grid-template-columns:1fr}.plate+.plate{border:0;border-top:1px solid var(--line)}.art img{height:min(49dvh,94vw)}.plate{padding:14px 6px 22px}.plate h2{font-size:31px}.plate p{max-width:40ch}.small{font-size:10px}#caption{font-size:14px}#readout{font-size:14px;width:max-content}#stage.walk #caption{display:none}}
+@media(prefers-reduced-motion:reduce){.art img{transition:none}}
+</style></head>
+<body>
+<main id="album">
+<header class="head"><div class="small engraving">The Wandering Keep &nbsp; / &nbsp; Roof studies</div><h1>The Admiral’s Garden</h1></header>
+<div id="sheets" role="group" aria-label="Compare the same floor">
+<button data-floor="-1" aria-pressed="true">Exterior</button>
+<button data-floor="0">IV<span class="word"> · Chart landing</span></button>
+<button data-floor="1">V<span class="word"> · Helm</span></button>
+<button data-floor="2">VI<span class="word"> · Lofts</span></button>
+<button data-floor="3">VII<span class="word"> · Glass walk</span></button>
+<button data-floor="4">VIII<span class="word"> · Garden</span></button>
+</div>
+<section id="plates"><!--PLATES--></section>
+<script id="drawings" type="application/json">[]</script>
+<p class="foot">Upper floors IV–VIII &nbsp; · &nbsp; Same scale and viewpoint &nbsp; · &nbsp; Concept models</p>
+</main>
+<main id="studio" hidden>
+<nav>
+<div class="row"><button id="home">← Compare</button><select id="layout" aria-label="Castle layout"></select></div>
+<div class="row" id="modes"><button data-mode="outside">Exterior</button><button data-mode="floor">Cutaway</button><button data-mode="walk">Walk</button></div>
+</nav>
+<div id="stage">
+<canvas aria-label="Interactive three-dimensional design study"></canvas>
+<div id="tags"></div><div id="readout" hidden></div><div id="caption"></div>
+<div id="keys" hidden><button data-key="w" aria-label="Forward">↑</button><button data-key="a" aria-label="Left">←</button><button data-key="s" aria-label="Back">↓</button><button data-key="d" aria-label="Right">→</button></div>
+<div id="notice" hidden>Preparing the house…</div>
+</div>
+<div id="dock">
+<div class="row" id="outside"><button id="wind">Windmill</button><button id="back">Lakeside</button><button id="high">Roof</button></div>
+<div class="row" id="decks" hidden><select id="level" aria-label="Floor"></select><select id="room" aria-label="Room"></select><button id="enter">Enter room</button><button id="labels" aria-pressed="true">Labels</button></div>
+<div class="row" id="stairs" hidden><button id="down">↓ Down</button><button id="up">↑ Up</button></div>
+<div id="help"></div>
+</div>
+</main>
+<!--BUNDLE-->
+</body></html>

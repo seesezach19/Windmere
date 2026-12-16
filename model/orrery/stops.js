@@ -1,0 +1,32 @@
+import {a,b,c,e,k,r} from './plan.js'
+
+export const stops=[
+  ['Astrological Hall',-.83,7.12,0,.207,.295],
+  ['Window Seat',-1.97,-2.94,a,-.4,.07],
+  ['Chart Landing',8.58,-6.44,b,-2.15,-.28],
+  ['The Library',-8.38,5.74,0,-.55,.055],
+  ['Curiosity Vault',12.491,1.828,0,1.374,.29],
+  ['North Gallery',8.35,-12.32,c,-1.57,.03],
+  ['Music Salon',-10.65,-2.64,c,-.54,.14],
+  ['Owlery',-20.12,3.6,e,-1.13,-.05],
+  ['Glass Promenade',-5.35,2.2,k,1.57,.054],
+  ['Cloud Garden',-5.248,4.435,r,1.048,.356],
+  ['Observatory',11.47,3.87,k,1.28,.19],
+  ['Stargazer’s Terrace',16.3,7.36,k,2.94,-.19],
+  ['The Helm',24.39,2.73,e,1.25,-.024],
+  ['Alchemy Studio',15.47,-4.58,c,.17,.034],
+  ['Celestial Baths',24.28,-6.58,c,.91,-.084],
+  ['Rose Gallery',-8.56,7.18,k,-1.84,.23],
+  ['Sunset Porch',-15.73,2,0,-1.57,-.099],
+  ['Supper Room',.48,-.34,-6,2.33,-.059],
+  ['Kitchen & Stores',-1.95,-.48,-6,-2.59,-.088],
+  ['Glasshouse',11.98,.03,-6,1.57,-.053],
+  ['Pilot’s Deck',19.82,.14,-6,1.57,-.113],
+  ['Crystal Chamber',-3.79,.15,-17.65,1.55,.166],
+  ['Clock Balcony',3.56,9.09,-6,3.14,-.13],
+  ['Kitchen Terrace',-10.98,-4.47,-6,-2.82,-.05],
+  ['Supper Stair',8.05,2.39,-.064,0,-.556],
+  ['Engine Stair',-5.61,-.74,-6.067,0,-.566],
+  ['Sleeping Loft',18.42,2.614,3.43,-2.206,-.18],
+  ['Library Hearth',-8.956,1.84,0,.367,-.108]
+]

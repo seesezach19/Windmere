@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "name": "windmere",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node scripts/portable.mjs && node scripts/export-keep.mjs",
+    "model": "node scripts/export-keep.mjs",
+    "soundtrack": "node scripts/soundtrack.mjs",
+    "orchestra": "node scripts/soundtrack.mjs --orchestra",
+    "test": "node --test",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "private": true,
+  "devDependencies": {
+    "vite": "7.3.1"
+  }
+}

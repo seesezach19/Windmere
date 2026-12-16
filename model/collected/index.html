@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>The Collected House · The Wandering Keep</title>
+<style>
+*{box-sizing:border-box}html,body,canvas{margin:0;width:100%;height:100%;overflow:hidden}body{background:#152032;color:#fff5d8;font-family:Georgia,serif}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}button,select{color:inherit;font:inherit;cursor:pointer;border:0;background:none;border-radius:24px;padding:10px 16px}button:focus-visible,select:focus-visible{outline:2px solid #fff1af}header,footer{position:absolute;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:24px 28px;pointer-events:none;gap:15px}header{top:0;align-items:flex-start;background:linear-gradient(#061225af,transparent);padding-bottom:52px}footer{bottom:0;background:linear-gradient(transparent,#050e20a6);padding-top:42px}nav,.frame{pointer-events:auto;background:#101b2ce8;border:1px solid #dbb773b8;box-shadow:0 2px 14px #1c100e35;border-radius:28px;display:flex;align-items:center;padding:3px;font-size:15px}button:hover,select:hover{background:#fff1bf29}button[aria-pressed=true]{color:#241b14;background:#ffe4a9}#tour{white-space:nowrap}#title{display:flex;align-items:center;gap:14px;text-shadow:0 2px 6px #000}h1{font-size:clamp(21px,2.1vw,36px);margin:4px 0 0;font-weight:400}small{font:600 10px system-ui;letter-spacing:.23em;color:#ffe1a0;text-transform:uppercase}svg{width:47px;height:47px;stroke:#ffe2a4;fill:none;stroke-width:1.25;filter:drop-shadow(0px 2px 4px #181524)}#hint{font:500 13px system-ui;text-shadow:0 1px 4px #000;padding:0 12px;line-height:1.7}#bar{display:flex;gap:12px;pointer-events:auto;align-items:center}option{background:#152238}#loading{position:absolute;inset:0;background:#151e2c;display:grid;place-content:center;text-align:center;gap:14px;font-size:32px}#loading svg{margin:auto;width:74px;height:74px}#pad{display:none;touch-action:none;position:absolute;left:26px;bottom:95px;background:#0e1b3170;border-radius:50%;border:1px solid #f8d5909c;width:104px;height:104px}#stick{width:42px;height:42px;position:absolute;top:30px;left:30px;background:#fff4dcce;border-radius:100%}[hidden],#loading[hidden]{display:none!important}#levels{font:12px system-ui;padding:0 10px;color:#ffde9b;border-left:1px solid #b7945688;white-space:nowrap}body.clean header,body.clean footer,body.clean #pad{display:none}
+@media(pointer:coarse){#pad{display:block}#hint{display:none}}
+@media(max-width:800px){header,footer{padding:14px;gap:10px}h1{font-size:21px}small{font-size:8px}#title{gap:8px}svg{width:32px;height:32px}nav,.frame{font-size:13px}button,select{padding:9px 11px}#hint,#levels{display:none}#bar{gap:6px}header{padding-bottom:30px}footer{padding-top:28px}}
+@media(max-width:600px){nav{align-self:center}nav button{padding:9px clamp(6px,2.4vw,11px)}header{flex-direction:column}select{max-width:53vw}#bar{width:100%;justify-content:space-between}#pad{bottom:82px}}
+#labels{position:absolute;inset:0;pointer-events:none}.pin{position:absolute;left:0;top:0;pointer-events:auto;white-space:nowrap;background:#101a2eea;border:1px solid #ddb27cbd;color:#ffe7b9;padding:6px 11px;font:14px Georgia,serif;box-shadow:0 3px 9px #06081955}.pin span{font:500 11px system-ui;color:#edc187;margin-left:4px}.pin:hover,.pin:focus-visible{background:#382618;border-color:#ffdc95}
+@media(max-width:760px){.pin{font-size:12px;padding:5px 8px}.pin span{display:none}nav button{font-size:12px;padding:9px 1.8vw}}
+@media(max-width:360px){nav button{padding:8px 1.3vw}#rooms{max-width:45vw}}
+#operate{position:absolute;left:50%;transform:translateX(-50%);bottom:94px;white-space:nowrap;box-shadow:0 3px 18px #10090069;background:#111b2dee;color:#fff1cf;border:1px solid #f3c679;padding:11px 18px}
+#operate:hover,#operate:focus-visible{background:#3e3024}
+#operate::after{content:"E";display:inline-block;margin-left:13px;padding:2px 6px;font:600 12px system-ui;color:#39250e;background:#f8daa0;border-radius:4px}
+body.clean #operate{display:none}
+@media(pointer:coarse){#operate::after{display:none}#operate{left:auto;right:18px;bottom:119px;transform:none;font-size:14px}}
+</style></head>
+<body><canvas aria-label="The Collected House 3D study"></canvas><div id="labels" hidden></div>
+<header>
+<div id="title"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="16"/><path d="M24 0 27 20 48 24 27 27 24 48 21 27 0 24 21 20Z" fill="#f5dca5"/><ellipse rx="22" ry="8" cx="24" cy="24" transform="rotate(-45 24 24)"/></svg><div><small>The Collected House &nbsp; / &nbsp; Study II</small><h1 id="place">Astrological Hall</h1></div></div>
+<nav aria-label="View"><button data-mode="opera">Opera</button><button data-mode="outside">Clock</button><button data-mode="plan">Plan</button><button data-mode="section">Cutaway</button><button data-mode="clay">Clay</button><button data-mode="walk">Walk</button></nav>
+</header>
+<div id="pad" hidden><div id="stick"></div></div>
+<button id="operate" hidden aria-live="polite"></button>
+<footer><div id="bar"><div class="frame"><select id="rooms" aria-label="Go to room"></select><span id="levels"></span></div><div class="frame"><button id="tour">▷ &nbsp;Guided walk</button></div></div><div id="hint"></div></footer>
+<div id="loading"><small>The Wandering Keep</small>The Collected House<small id="status">Raising the keep…</small></div>
+<!--BUNDLE-->
+</body></html>
